@@ -50,12 +50,15 @@ course-support-agent/
    pip install -r requirements.txt
    ```
 
-4. Создайте файл `.env` в корне проекта и укажите параметры OpenAI-совместимого API:
-   ```env
-   LLM_BASE_URL=http://77.50.203.6/v1
-   LLM_API_KEY=ваш_api_ключ
-   LLM_MODEL=qwen3.6-27b
-   ```
+4. Создайте файл `.env` в корне проекта (замените `ваш_api_ключ` на реальный ключ):
+
+```bash
+cat << 'EOF' > .env
+LLM_BASE_URL=[http://77.50.203.6/v1](http://77.50.203.6/v1)
+LLM_API_KEY=ваш_api_ключ
+LLM_MODEL=qwen3.6-27b
+EOF
+```
 
 5. Инициализируйте базу данных `shop.db` из дампа `shop/shop.sql`:
    ```bash
