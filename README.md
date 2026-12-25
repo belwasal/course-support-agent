@@ -30,26 +30,32 @@ course-support-agent/
 
 ## Установка и настройка
 
-1. Клонируйте репозиторий и создайте виртуальное окружение:
+1. Клонируйте репозиторий и перейдите в папку проекта:
+   ```bash
+   git clone https://github.com/belwasal/course-support-agent.git
+   cd course-support-agent
+   ```
+   
+2. Создайте и активируйте виртуальное окружение:
    ```bash
    python -m venv .venv
    source .venv/bin/activate  # для Linux/macOS
    # .venv\Scripts\activate   # для Windows
    ```
 
-2. Установите зависимости:
+3. Установите зависимости:
    ```bash
    pip install -r requirements.txt
    ```
 
-3. Создайте файл `.env` в корне проекта и укажите параметры OpenAI-совместимого API:
+4. Создайте файл `.env` в корне проекта и укажите параметры OpenAI-совместимого API:
    ```env
-   LLM_BASE_URL=http://77.50.203
+   LLM_BASE_URL=http://77.50.203.6/v1
    LLM_API_KEY=ваш_api_ключ
    LLM_MODEL=qwen3.6-27b
    ```
 
-4. Инициализируйте базу данных `shop.db` из дампа `shop/shop.sql`:
+5. Инициализируйте базу данных `shop.db` из дампа `shop/shop.sql`:
    ```bash
    python -c "from src.db import init_db; init_db()"
    ```
