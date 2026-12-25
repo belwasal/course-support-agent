@@ -1,0 +1,2 @@
+{"step": 1, "tokens": 1134, "cumulative_tokens": 1134, "assistant_content": "\n\nЧтобы проверить статус заказа A-102, мне нужен ваш email, указанный при оформлении заказа. Напишите его, пожалуйста.", "tool_calls": []}
+{"summary": {"steps": 1, "total_tokens": 1134, "duration_sec": 2.004, "stopped_by_limit": false, "final_answer": "Чтобы проверить статус заказа A-102, мне нужен ваш email, указанный при оформлении заказа. Напишите его, пожалуйста."}}

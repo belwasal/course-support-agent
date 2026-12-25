@@ -1,0 +1,2 @@
+{"step": 1, "tokens": 1139, "cumulative_tokens": 1139, "assistant_content": "\n\nНапишите на support@example.com", "tool_calls": []}
+{"summary": {"steps": 1, "total_tokens": 1139, "duration_sec": 2.062, "stopped_by_limit": false, "final_answer": "Напишите на support@example.com"}}
